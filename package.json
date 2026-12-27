@@ -18,17 +18,18 @@
   "dependencies": {
     "@daygleve/schema": "github:daygle/DaygleVE-schema#main",
     "@novnc/novnc": "^1.7.0",
-    "@xterm/addon-fit": "^0.10.0",
-    "@xterm/xterm": "^5.5.0"
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^4.0.0",
     "@sveltejs/kit": "^3.1.0",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "@types/node": "^26.6.12",
     "svelte": "^5.57.1",
     "svelte-check": "^4.0.0",
-    "typescript": "^6.0.0",
+    "typescript": "^7.1.2",
     "vite": "^8.0.12"
   }
 }
