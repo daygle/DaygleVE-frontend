@@ -88,4 +88,4 @@ npm run build          # production build (adapter-node)
 
 ## License
 
-Apache-2.0.
+[MIT](LICENSE)
