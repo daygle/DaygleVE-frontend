@@ -24,7 +24,7 @@ jobs:
           tar -czf "daygleve-frontend-${{ github.ref_name }}.tar.gz" -C build .
           sha256sum daygleve-frontend-*.tar.gz > daygleve-frontend-${{ github.ref_name }}.sha256
       - name: Publish release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             daygleve-frontend-*.tar.gz
